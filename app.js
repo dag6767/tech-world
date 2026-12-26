@@ -1,4 +1,3 @@
-
 const devices = [];
 
 function addIphones(year, models, screen, chip, camera, ram) {
