@@ -80,7 +80,105 @@ devices.push(
   {name:"Galaxy Watch6",brand:"Samsung",type:"Часы",year:2023,display:"AMOLED",chip:"Exynos W930",camera:"Нет",ram:"2 ГБ",price:19990}
 );
 
-const $ = s => document.querySelector(s);
+const $ = s => document.querySelector(s); 
+devices.push(
+  // SAMSUNG GALAXY
+  {name:"Galaxy S23",brand:"Samsung",type:"Смартфон",year:2023,display:"6.1″ AMOLED 120 Гц",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Galaxy S23+",brand:"Samsung",type:"Смартфон",year:2023,display:"6.6″ AMOLED 120 Гц",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Galaxy S23 Ultra",brand:"Samsung",type:"Смартфон",year:2023,display:"6.8″ AMOLED 120 Гц",chip:"Snapdragon 8 Gen 2",camera:"200 Мп",ram:"12 ГБ",price:0},
+  {name:"Galaxy S23 FE",brand:"Samsung",type:"Смартфон",year:2023,display:"6.4″ AMOLED",chip:"Exynos 2200",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Galaxy S24+",brand:"Samsung",type:"Смартфон",year:2024,display:"6.7″ AMOLED",chip:"Exynos 2400",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Galaxy S24 FE",brand:"Samsung",type:"Смартфон",year:2024,display:"6.7″ AMOLED",chip:"Exynos 2400e",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Galaxy S25",brand:"Samsung",type:"Смартфон",year:2025,display:"6.2″ AMOLED",chip:"Snapdragon 8 Elite",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Galaxy S25+",brand:"Samsung",type:"Смартфон",year:2025,display:"6.7″ AMOLED",chip:"Snapdragon 8 Elite",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Galaxy S25 Ultra",brand:"Samsung",type:"Смартфон",year:2025,display:"6.9″ AMOLED",chip:"Snapdragon 8 Elite",camera:"200 Мп",ram:"12 ГБ",price:0},
+  {name:"Galaxy Z Flip6",brand:"Samsung",type:"Смартфон",year:2024,display:"6.7″ AMOLED",chip:"Snapdragon 8 Gen 3",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Galaxy Z Fold6",brand:"Samsung",type:"Смартфон",year:2024,display:"7.6″ складной AMOLED",chip:"Snapdragon 8 Gen 3",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Galaxy A55",brand:"Samsung",type:"Смартфон",year:2024,display:"6.6″ AMOLED",chip:"Exynos 1480",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Galaxy A35",brand:"Samsung",type:"Смартфон",year:2024,display:"6.6″ AMOLED",chip:"Exynos 1380",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Galaxy A56",brand:"Samsung",type:"Смартфон",year:2025,display:"6.7″ AMOLED",chip:"Exynos 1580",camera:"50 Мп",ram:"8 ГБ",price:0},
+
+  // GOOGLE PIXEL
+  {name:"Pixel 7",brand:"Google",type:"Смартфон",year:2022,display:"6.3″ OLED",chip:"Google Tensor G2",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Pixel 7 Pro",brand:"Google",type:"Смартфон",year:2022,display:"6.7″ OLED",chip:"Google Tensor G2",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Pixel 8",brand:"Google",type:"Смартфон",year:2023,display:"6.2″ OLED",chip:"Google Tensor G3",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Pixel 8 Pro",brand:"Google",type:"Смартфон",year:2023,display:"6.7″ OLED",chip:"Google Tensor G3",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Pixel 8a",brand:"Google",type:"Смартфон",year:2024,display:"6.1″ OLED",chip:"Google Tensor G3",camera:"64 Мп",ram:"8 ГБ",price:0},
+  {name:"Pixel 9",brand:"Google",type:"Смартфон",year:2024,display:"6.3″ OLED",chip:"Google Tensor G4",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Pixel 9 Pro XL",brand:"Google",type:"Смартфон",year:2024,display:"6.8″ OLED",chip:"Google Tensor G4",camera:"50 Мп",ram:"16 ГБ",price:0},
+  {name:"Pixel 9 Pro Fold",brand:"Google",type:"Смартфон",year:2024,display:"8″ складной OLED",chip:"Google Tensor G4",camera:"48 Мп",ram:"16 ГБ",price:0},
+
+  // XIAOMI / REDMI / POCO
+  {name:"Xiaomi 13",brand:"Xiaomi",type:"Смартфон",year:2023,display:"6.36″ AMOLED",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Xiaomi 13 Pro",brand:"Xiaomi",type:"Смартфон",year:2023,display:"6.73″ AMOLED",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Xiaomi 13 Ultra",brand:"Xiaomi",type:"Смартфон",year:2023,display:"6.73″ AMOLED",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Xiaomi 14 Pro",brand:"Xiaomi",type:"Смартфон",year:2023,display:"6.73″ AMOLED",chip:"Snapdragon 8 Gen 3",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Xiaomi 14 Ultra",brand:"Xiaomi",type:"Смартфон",year:2024,display:"6.73″ AMOLED",chip:"Snapdragon 8 Gen 3",camera:"50 Мп",ram:"16 ГБ",price:0},
+  {name:"Xiaomi 15",brand:"Xiaomi",type:"Смартфон",year:2025,display:"6.36″ AMOLED",chip:"Snapdragon 8 Elite",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Xiaomi 15 Ultra",brand:"Xiaomi",type:"Смартфон",year:2025,display:"6.73″ AMOLED",chip:"Snapdragon 8 Elite",camera:"50 Мп",ram:"16 ГБ",price:0},
+  {name:"Redmi Note 12",brand:"Xiaomi",type:"Смартфон",year:2023,display:"6.67″ AMOLED",chip:"Snapdragon 685",camera:"50 Мп",ram:"4 ГБ",price:0},
+  {name:"Redmi Note 12 Pro",brand:"Xiaomi",type:"Смартфон",year:2022,display:"6.67″ AMOLED",chip:"Dimensity 1080",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Redmi Note 13",brand:"Xiaomi",type:"Смартфон",year:2024,display:"6.67″ AMOLED",chip:"Snapdragon 685",camera:"108 Мп",ram:"6 ГБ",price:0},
+  {name:"Redmi Note 13 Pro+",brand:"Xiaomi",type:"Смартфон",year:2024,display:"6.67″ AMOLED",chip:"Dimensity 7200 Ultra",camera:"200 Мп",ram:"12 ГБ",price:0},
+  {name:"Redmi Note 14 Pro+",brand:"Xiaomi",type:"Смартфон",year:2025,display:"6.67″ AMOLED",chip:"Snapdragon 7s Gen 3",camera:"200 Мп",ram:"12 ГБ",price:0},
+  {name:"POCO X6 Pro",brand:"Xiaomi",type:"Смартфон",year:2024,display:"6.67″ AMOLED",chip:"Dimensity 8300 Ultra",camera:"64 Мп",ram:"12 ГБ",price:0},
+  {name:"POCO F6",brand:"Xiaomi",type:"Смартфон",year:2024,display:"6.67″ AMOLED",chip:"Snapdragon 8s Gen 3",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"POCO F6 Pro",brand:"Xiaomi",type:"Смартфон",year:2024,display:"6.67″ AMOLED",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"POCO X7 Pro",brand:"Xiaomi",type:"Смартфон",year:2025,display:"6.67″ AMOLED",chip:"Dimensity 8400 Ultra",camera:"50 Мп",ram:"12 ГБ",price:0},
+
+  // ONEPLUS / MOTOROLA / NOTHING
+  {name:"OnePlus 11",brand:"OnePlus",type:"Смартфон",year:2023,display:"6.7″ AMOLED",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"OnePlus 12R",brand:"OnePlus",type:"Смартфон",year:2024,display:"6.78″ AMOLED",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"16 ГБ",price:0},
+  {name:"OnePlus 13",brand:"OnePlus",type:"Смартфон",year:2025,display:"6.82″ AMOLED",chip:"Snapdragon 8 Elite",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"OnePlus Nord 4",brand:"OnePlus",type:"Смартфон",year:2024,display:"6.74″ AMOLED",chip:"Snapdragon 7+ Gen 3",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Motorola Edge 50 Pro",brand:"Motorola",type:"Смартфон",year:2024,display:"6.7″ pOLED",chip:"Snapdragon 7 Gen 3",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Motorola Razr 50 Ultra",brand:"Motorola",type:"Смартфон",year:2024,display:"6.9″ складной pOLED",chip:"Snapdragon 8s Gen 3",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Nothing Phone (2)",brand:"Nothing",type:"Смартфон",year:2023,display:"6.7″ OLED",chip:"Snapdragon 8+ Gen 1",camera:"50 Мп",ram:"12 ГБ",price:0},
+  {name:"Nothing Phone (2a)",brand:"Nothing",type:"Смартфон",year:2024,display:"6.7″ AMOLED",chip:"Dimensity 7200 Pro",camera:"50 Мп",ram:"8 ГБ",price:0},
+  {name:"Nothing Phone (3a)",brand:"Nothing",type:"Смартфон",year:2025,display:"6.77″ AMOLED",chip:"Snapdragon 7s Gen 3",camera:"50 Мп",ram:"8 ГБ",price:0},
+
+  // TABLETS
+  {name:"iPad 10",brand:"Apple",type:"Планшет",year:2022,display:"10.9″ Liquid Retina",chip:"A14 Bionic",camera:"12 Мп",ram:"4 ГБ",price:0},
+  {name:"iPad mini 6",brand:"Apple",type:"Планшет",year:2021,display:"8.3″ Liquid Retina",chip:"A15 Bionic",camera:"12 Мп",ram:"4 ГБ",price:0},
+  {name:"iPad mini 7",brand:"Apple",type:"Планшет",year:2024,display:"8.3″ Liquid Retina",chip:"A17 Pro",camera:"12 Мп",ram:"8 ГБ",price:0},
+  {name:"iPad Pro M4",brand:"Apple",type:"Планшет",year:2024,display:"11″ OLED",chip:"Apple M4",camera:"12 Мп",ram:"8 ГБ",price:0},
+  {name:"Galaxy Tab S9",brand:"Samsung",type:"Планшет",year:2023,display:"11″ AMOLED",chip:"Snapdragon 8 Gen 2",camera:"13 Мп",ram:"8 ГБ",price:0},
+  {name:"Galaxy Tab S9 Ultra",brand:"Samsung",type:"Планшет",year:2023,display:"14.6″ AMOLED",chip:"Snapdragon 8 Gen 2",camera:"13 Мп",ram:"12 ГБ",price:0},
+  {name:"Galaxy Tab S10 Ultra",brand:"Samsung",type:"Планшет",year:2024,display:"14.6″ AMOLED",chip:"Dimensity 9300+",camera:"13 Мп",ram:"12 ГБ",price:0},
+  {name:"Xiaomi Pad 6",brand:"Xiaomi",type:"Планшет",year:2023,display:"11″ LCD 144 Гц",chip:"Snapdragon 870",camera:"13 Мп",ram:"8 ГБ",price:0},
+  {name:"Xiaomi Pad 6S Pro",brand:"Xiaomi",type:"Планшет",year:2024,display:"12.4″ LCD 144 Гц",chip:"Snapdragon 8 Gen 2",camera:"50 Мп",ram:"8 ГБ",price:0},
+
+  // LAPTOPS
+  {name:"MacBook Air M2",brand:"Apple",type:"Ноутбук",year:2022,display:"13.6″",chip:"Apple M2",camera:"1080p",ram:"8 ГБ",price:0},
+  {name:"MacBook Air M3 15",brand:"Apple",type:"Ноутбук",year:2024,display:"15.3″",chip:"Apple M3",camera:"1080p",ram:"8 ГБ",price:0},
+  {name:"MacBook Pro M3 Pro",brand:"Apple",type:"Ноутбук",year:2023,display:"14.2″ Liquid Retina XDR",chip:"Apple M3 Pro",camera:"1080p",ram:"18 ГБ",price:0},
+  {name:"MacBook Pro M4",brand:"Apple",type:"Ноутбук",year:2024,display:"14.2″ Liquid Retina XDR",chip:"Apple M4",camera:"12 Мп",ram:"16 ГБ",price:0},
+  {name:"ASUS Zenbook 14 OLED",brand:"ASUS",type:"Ноутбук",year:2024,display:"14″ OLED",chip:"Intel Core Ultra",camera:"1080p",ram:"16 ГБ",price:0},
+  {name:"ASUS ROG Strix G16",brand:"ASUS",type:"Ноутбук",year:2024,display:"16″ IPS",chip:"Intel Core i9",camera:"1080p",ram:"16 ГБ",price:0},
+  {name:"Lenovo Legion Pro 5",brand:"Lenovo",type:"Ноутбук",year:2024,display:"16″ IPS",chip:"AMD Ryzen 7",camera:"1080p",ram:"16 ГБ",price:0},
+  {name:"Lenovo Yoga Slim 7",brand:"Lenovo",type:"Ноутбук",year:2024,display:"14″ OLED",chip:"AMD Ryzen 7",camera:"1080p",ram:"16 ГБ",price:0},
+  {name:"HP Spectre x360 14",brand:"HP",type:"Ноутбук",year:2024,display:"14″ OLED",chip:"Intel Core Ultra 7",camera:"9 Мп",ram:"16 ГБ",price:0},
+  {name:"Dell XPS 16",brand:"Dell",type:"Ноутбук",year:2024,display:"16″ OLED",chip:"Intel Core Ultra 7",camera:"1080p",ram:"16 ГБ",price:0},
+
+  // AUDIO
+  {name:"AirPods 3",brand:"Apple",type:"Наушники",year:2021,display:"Нет",chip:"H1",camera:"Нет",ram:"Нет",price:0},
+  {name:"AirPods 4",brand:"Apple",type:"Наушники",year:2024,display:"Нет",chip:"H2",camera:"Нет",ram:"Нет",price:0},
+  {name:"AirPods Max USB-C",brand:"Apple",type:"Наушники",year:2024,display:"Нет",chip:"H1",camera:"Нет",ram:"Нет",price:0},
+  {name:"Sony WH-1000XM5",brand:"Sony",type:"Наушники",year:2022,display:"Нет",chip:"Интегрированный процессор",camera:"Нет",ram:"Нет",price:0},
+  {name:"Sony WF-1000XM5",brand:"Sony",type:"Наушники",year:2023,display:"Нет",chip:"V2",camera:"Нет",ram:"Нет",price:0},
+  {name:"Samsung Galaxy Buds3 Pro",brand:"Samsung",type:"Наушники",year:2024,display:"Нет",chip:"Bluetooth Audio",camera:"Нет",ram:"Нет",price:0},
+  {name:"Nothing Ear",brand:"Nothing",type:"Наушники",year:2024,display:"Нет",chip:"Wireless Audio",camera:"Нет",ram:"Нет",price:0},
+
+  // SMARTWATCHES
+  {name:"Apple Watch SE 2",brand:"Apple",type:"Часы",year:2022,display:"OLED",chip:"S8",camera:"Нет",ram:"Нет",price:0},
+  {name:"Apple Watch Series 9",brand:"Apple",type:"Часы",year:2023,display:"OLED",chip:"S9",camera:"Нет",ram:"Нет",price:0},
+  {name:"Apple Watch Series 10",brand:"Apple",type:"Часы",year:2024,display:"OLED",chip:"S10",camera:"Нет",ram:"Нет",price:0},
+  {name:"Apple Watch Ultra 2",brand:"Apple",type:"Часы",year:2023,display:"OLED",chip:"S9",camera:"Нет",ram:"Нет",price:0},
+  {name:"Galaxy Watch5 Pro",brand:"Samsung",type:"Часы",year:2022,display:"AMOLED",chip:"Exynos W920",camera:"Нет",ram:"1.5 ГБ",price:0},
+  {name:"Galaxy Watch7",brand:"Samsung",type:"Часы",year:2024,display:"AMOLED",chip:"Exynos W1000",camera:"Нет",ram:"2 ГБ",price:0},
+  {name:"Galaxy Watch Ultra",brand:"Samsung",type:"Часы",year:2024,display:"AMOLED",chip:"Exynos W1000",camera:"Нет",ram:"2 ГБ",price:0}
+);
+
 const app = document.querySelector("#app") || document.querySelector("main") || document.body;
 
 let favorites = JSON.parse(localStorage.getItem("tw-favorites") || "[]");
