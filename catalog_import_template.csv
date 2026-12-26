@@ -1,0 +1,1 @@
+id,name,brand,type,price,year,screen,refresh,chip,ram,storage,battery,camera,os,rating,imageUrl,connectivity,weight,protection,charging,gpu\nexample-phone,Example Phone,Example,Смартфон,0,2026,6.5 OLED,120 Гц,Example SoC,8 ГБ,128 ГБ,5000 мА·ч,50+12 Мп,Android,8.0,,,,,,\n
